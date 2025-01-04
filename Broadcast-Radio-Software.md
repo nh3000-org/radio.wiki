@@ -38,6 +38,13 @@ NWS is used to insert a controlled segment into the broadcast schedule at the to
 
 NEXT is a special category which will play after the current segment is played.
 
-  
 
+**Each entry in the stub must be unique!!!**
 
+# ONAIR
+
+Any problems encountered during broadcast, are written to the Messages Tab in the user interface.
+
+# MESSAGES
+
+This is the log of important about the broadcast stack.  You can erase all messages in thius queue from the Logon Tab.
