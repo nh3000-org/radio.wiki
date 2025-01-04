@@ -16,6 +16,8 @@ Browse to the location of your working copy
 
 To enable a remote program directory to build a weekly/daily upload of content, a stub is provided. The stub is created on the server and can be zipped and downloaded to a local machine.  New categories CAN NOT be generated here.  A new category must be created through the interface, and a new stub created and downloaded.
 
+## Stub Contents
+
 The contents of each category is an mp3 using the name format of ARTIST-SONG-ALMUM.mp3.  The dashes are mandatory. For TOP40 category, each entry may have three segments:
 
 *  ARTIST-SONG-ALMUM.mp3
@@ -23,6 +25,12 @@ The contents of each category is an mp3 using the name format of ARTIST-SONG-ALM
 *  ARTIST-SONG-ALMUM-OUTRO.mp3
 
 This adds the ability to introduce new songs, the INTRO/OUTRO is based on even or odd seconds.  When a song is moved to another category, the INTRO/OUTRO segments are deleted   
+
+## Stub Rotation
+
+Rotate the stub by unzipping the original stub and fill it with content.. Transfer the stub to the broadcast server and import it.
+
+
 
 ## Maintenance
 
