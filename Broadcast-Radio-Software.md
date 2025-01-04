@@ -10,11 +10,11 @@ The contents of each category is an mp3 using the name format of ARTIST-SONG-ALM
 
 This adds the ability to introduce new songs, the INTRO/OUTRO is based on even or odd seconds.  When a song is moved to another category, the INTRO/OUTRO segments are deleted   
 
-## Schedule Maintenance
+## Maintenance
 
 To facilitate rapid building, a copy function is available to copy from one day to another day.
 
-# Schedule Categories
+## Categories
 
 ## NWS - News Weather Sports
 
