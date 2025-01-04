@@ -26,11 +26,11 @@ To enable a remote program directory to build a weekly/daily upload of content, 
 
 ## Stub Contents
 
-The contents of each category is an mp3 using the name format of ARTIST-SONG-ALMUM.mp3.  The dashes are mandatory. For TOP40 category, each entry may have three segments:
+The contents of each category is an mp3 using the name format of ARTIST-SONG-ALBUM.mp3.  The dashes are mandatory. For TOP40 category, each entry may have three segments:
 
-*  ARTIST-SONG-ALMUM.mp3
-*  ARTIST-SONG-ALMUM-INTRO.mp3
-*  ARTIST-SONG-ALMUM-OUTRO.mp3
+*  ARTIST-SONG-ALBUM.mp3
+*  ARTIST-SONG-ALBUM-INTRO.mp3
+*  ARTIST-SONG-ALBUM-OUTRO.mp3
 
 This adds the ability to introduce new songs, the INTRO/OUTRO is based on even or odd seconds.  When a song is moved to another category, the INTRO/OUTRO segments are deleted   
 
