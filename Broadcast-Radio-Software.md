@@ -1,5 +1,5 @@
-# Schedule Export Stub
-
+# Schedule 
+## Export Stub
 To enable a remote program directory to build a weekly/daily upload of content, a stub is provided. The stub is created on the server and can be zipped and downloaded to a local machine.  New categories CAN NOT be generated here.  A new category must be created through the interface, and a new stub created and downloaded.
 
 The contents of each category is an mp3 using the name format of ARTIST-SONG-ALMUM.mp3.  The dashes are mandatory. For TOP40 category, each entry may have three segments:
@@ -10,7 +10,7 @@ The contents of each category is an mp3 using the name format of ARTIST-SONG-ALM
 
 This adds the ability to introduce new songs, the INTRO/OUTRO is based on even or odd seconds.  When a song is moved to another category, the INTRO/OUTRO segments are deleted   
 
-# Schedule Maintenance
+## Schedule Maintenance
 
 To facilitate rapid building, a copy function is available to copy from one day to another day.
 
