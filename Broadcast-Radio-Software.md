@@ -1,5 +1,19 @@
+# Inventory
+
+## ADD/CHANGE/DELETE
+
+Inventory items can be maintained here.  Adding an item requires a upload of the content after saving.  It may be necessary to move the ADD window to access the file browser.  Browse to the README.txt to start importing.  Any errors are stored under the messages tab.  Use the three-lines to access different interface options.  For further instructions see:  [Messaging Wiki](https://github.com/nh3000-org/nh3000/wiki).
+
+**Each entry in the stub must be unique!!!**
+
+##  Import Stub
+
+Browse to the location of your working copy
+
 # Schedule 
+
 ## Export Stub
+
 To enable a remote program directory to build a weekly/daily upload of content, a stub is provided. The stub is created on the server and can be zipped and downloaded to a local machine.  New categories CAN NOT be generated here.  A new category must be created through the interface, and a new stub created and downloaded.
 
 The contents of each category is an mp3 using the name format of ARTIST-SONG-ALMUM.mp3.  The dashes are mandatory. For TOP40 category, each entry may have three segments:
@@ -16,11 +30,11 @@ To facilitate rapid building, a copy function is available to copy from one day 
 
 ## Categories
 
-## NWS - News Weather Sports
+### NWS - News Weather Sports
 
 NWS is used to insert a controlled segment into the broadcast schedule at the top of the hour.  After the segment is played then it is deleted from the system.  To pre-load a drive time NWS, put 3 segment in the category.
 
-## NEXT - Next
+### NEXT - Next
 
 NEXT is a special category which will play after the current segment is played.
 
