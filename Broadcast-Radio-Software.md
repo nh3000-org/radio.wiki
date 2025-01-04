@@ -1,3 +1,7 @@
+# Network Flow
+
+The software is designed to run on a Linux server with a desk too.  A VPN connection to the network and then a Remote Desktop to the server is used for administration.  Layer 3 (VPN) or Layer 2 (MPLS)
+will both work but MPLS provides better security.  Consult with your network engineer for additional information.
 # Inventory
 
 ## ADD/CHANGE/DELETE
@@ -44,7 +48,7 @@ Rotate the stub by unzipping the original stub and fill it with content.. Transf
 
 To facilitate rapid building, a copy function is available to copy from one day to another day.
 
-## Categories
+# Categories
 
 ### NWS - News Weather Sports
 
@@ -61,6 +65,8 @@ NEXT is a special category which will play after the current segment is played.
 
 Any problems encountered during broadcast, are written to the Messages Tab in the user interface.
 
+A good sound card is  [Audio Science ASI5811](https://www.bsiusa.com/product/accessories/audiocards/audio-science-asi5811/) Which supports broadcast inputs and outputs, which can be used in the studio and tower. For studio use, the requirements for the mixer are changed.  I personally think usb to the computer from a mixer is more versatile
+
 # MESSAGES
 
-This is the log of important about the broadcast stack.  You can erase all messages in thius queue from the Logon Tab.
+This is the log of important information about the broadcast stack.  You can erase all messages in this queue from the Logon Tab.
