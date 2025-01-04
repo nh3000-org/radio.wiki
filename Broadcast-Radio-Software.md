@@ -1,3 +1,7 @@
+# Use Case
+
+Put broadcast signal and administrative at a tower location.  Remote studio for content creation.  The administrative client can work through the vpn but will use much more bandwidth then using the remote desktop.
+
 # Network Flow
 
 The software is designed to run on a Linux server with a desk too.  A VPN connection to the network and then a Remote Desktop to the server is used for administration.  Layer 3 (VPN) or Layer 2 (MPLS)
