@@ -4,6 +4,14 @@
 
 Inventory items can be maintained here.  Adding an item requires a upload of the content after saving.  It may be necessary to move the ADD window to access the file browser.  Browse to the README.txt to start importing.  Any errors are stored under the messages tab.  Use the three-lines to access different interface options.  For further instructions see:  [Messaging Wiki](https://github.com/nh3000-org/nh3000/wiki).
 
+Inventory is an mp4 in 192k export format.  Recommended equipment for voice tracking:
+
+*  Microphone - xlr SMC 57 or SMC 57 BETA
+*  Mixer that supports two channel recording and a USB 3 interface to the computer
+*  Software Audacity on the computer
+
+If the studio is going to be used to record artists, the more mics and a larger mixer is needed.  Cuebase is a good option for multi-track recording software.
+
 **Each entry in the stub must be unique!!!**
 
 ##  Import Stub
