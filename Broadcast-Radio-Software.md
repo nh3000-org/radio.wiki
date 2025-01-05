@@ -74,3 +74,9 @@ A good sound card is  [Audio Science ASI5811](https://www.bsiusa.com/product/acc
 # MESSAGES
 
 This is the log of important information about the broadcast stack.  You can erase all messages in this queue from the Logon Tab.
+
+## POSTGRESQL Log
+2024-11-18 10:42:49.182 CST [36300] postgres@radio ERROR:  syntax error at or near "create" at character 46
+2024-11-18 10:42:49.182 CST [36300] postgres@radio STATEMENT:  create index on schedule (day,hour,sequence)
+24-12-01 14:36:39.658 CST [219597] postgres@radio LOG:  could not receive data from client: Connection reset by peer
+2024-12-01 15:39:09.713 CST [226028] postgres@radio LOG:  could not receive data from client: Connection reset by peer
