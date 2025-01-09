@@ -2,4 +2,4 @@ This software offers the capability of running a broadcast radio station.  We ha
 
 # IMPORTANT
 
-Regenerate the TLS certs and keys should be the first step in setting up.  TLS is used for the content store (NATS) and the data base (postgresql).
+Regenerate the TLS certs and keys should be the first step in setting up.  TLS is used for the content store (NATS) and the data base (postgresql).  See [How To](https://github.com/nh3000-org/nh3000/wiki)  this base code was forked from this repository.
