@@ -1,1 +1,1 @@
-Welcome to the radio wiki!
+This software offers the capability of running a broadcast radio station.  We have included hooks to play MP4's to see if it is a viable solution for you tube live streamers who are just playing archived content.  You Tube streaming is experimental now.
