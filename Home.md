@@ -21,3 +21,11 @@ Regenerate the TLS certs and keys should be the first step in setting up.  TLS i
 * Business Router that Supports Tunneling VPN
 
 This is a single computer offering a remote desktop and radio station control.  Individual assets or batch upload is supported (stub).  Automated and on-demand reports.  This computer plays the broadcast based on the configuration provided by the schedule.
+
+# Schedule
+
+The core of the player is the schedule which defines how the items are played.
+
+# Billing
+
+A third party billing system is required. Quick-books for example.  The system keeps track of traffic and provides an export that can be used to generate billing.  Each inventory in addition to schedule placement contains a start and stop date down to the minute.  This feature along with traffic provides everything necessary to manage add campaigns. 
