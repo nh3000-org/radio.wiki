@@ -1,5 +1,23 @@
-This software offers the capability of running a broadcast radio station.  We have included hooks to play MP4's to see if it is a viable solution for you tube live streamers who are just playing archived content.  You Tube streaming is experimental now.
+This software is used to run a broadcast radio station.  We have included hooks to play MP4's to see if it is a viable solution for you tube live streamers who are just playing archived content.  You Tube streaming is experimental now.
 
 # IMPORTANT
 
 Regenerate the TLS certs and keys should be the first step in setting up.  TLS is used for the content store (NATS) and the data base (postgresql).  See [How To](https://github.com/nh3000-org/nh3000/wiki)  this base code was forked from this repository.
+
+# Hardware Requirements
+
+* 32 Gb Memory
+* 5 ssd's as 1 boot drive and 1 home drive and 1 ZFS Raid with 3 drives
+* Modern Day Graphics Card
+* 8 core CPU with 16 threads
+* 1 Audio Sciences Audio Card for Balanced Output
+* Cabinet and power supply to support above
+* 2 network connection network card 1Gb
+* External SSD for Backup
+
+# Networking
+
+* Business Router with 8 RJ45 Connections
+* Business Router that Supports Tunneling VPN
+
+This is a single computer offering a remote desktop and radio station control.  Individual assets or batch upload is supported (stub).  Automated and on-demand reports.  This computer plays the broadcast based on the configuration provided by the schedule.
