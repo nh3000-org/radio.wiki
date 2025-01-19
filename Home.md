@@ -29,3 +29,5 @@ The core of the player is the schedule which defines how the items are played.
 # Billing
 
 A third party billing system is required. Quick-books for example.  The system keeps track of traffic and provides an export that can be used to generate billing.  Each inventory in addition to schedule placement contains a start and stop date down to the minute.  This feature along with traffic provides everything necessary to manage add campaigns. 
+
+Use the ALBUM portion of the Inventory to link adds to quick books.
