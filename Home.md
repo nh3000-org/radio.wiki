@@ -11,9 +11,9 @@ Regenerate the TLS certs and keys should be the first step in setting up.  TLS i
 
 Postgresql is used to manage system definitions ie: schedule, inventory etc...
 
-NATS is used to store the mp3's or mp4's for playback...
+NATS is used to store the mp3's or mp4's for playback. Here is a [How To](https://github.com/nh3000-org/nh3000/wiki/NATS-Server-Setup).
 
-Video requirements may include ffmpv...
+Video requirements may include ffmpv...(WIP)
 
 # Hardware Requirements
 
