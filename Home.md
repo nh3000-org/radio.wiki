@@ -1,8 +1,19 @@
 This software is used to run a broadcast radio station.  We have included hooks to play MP4's to see if it is a viable solution for you tube live streamers who are just playing archived content.  You Tube streaming is experimental now.
 
-# IMPORTANT
+# Certificates
 
 Regenerate the TLS certs and keys should be the first step in setting up.  TLS is used for the content store (NATS) and the data base (postgresql).  See [How To](https://github.com/nh3000-org/nh3000/wiki)  this base code was forked from this repository.
+
+#  Software Requirements
+
+* Postgresql [postgresql.org](https://www.postgresql.org/)
+* NATS [nats.io](https://nats.io/)
+
+Postgresql is used to manage system definitions ie: schedule, inventory etc...
+
+NATS is used to store the mp3's or mp4's for playback...
+
+Video requirements may include ffmpv...
 
 # Hardware Requirements
 
