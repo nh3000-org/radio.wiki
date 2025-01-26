@@ -26,6 +26,8 @@ Video requirements may include ffmpv...(WIP)
 * 2 network connection network card 1Gb
 * External SSD for Backup
 
+Hewlett Packard Enterprise ProLiant ML30 Gen11 with 4 samsung ssd 1tb drives looks like a good fit.
+
 # Networking
 
 * Business Router with 8 RJ45 Connections
