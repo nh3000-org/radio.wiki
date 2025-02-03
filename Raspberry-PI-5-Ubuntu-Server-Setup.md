@@ -3,19 +3,31 @@
 nano /etc/netplan/50-clout-init.yaml
 
 network:
+
   version: 2
+
   ethernets:
+
     eth0:
+
       optional: true
+
       dhcp4: false
+
       addresses: [192.168.88.231/24]
+
       routes: 
+
         - to: default
+
           via: 192.168.88.1
+
       nameservers:
+
         addresses: [1.1.1.1, 8.8.8.8]
 
 netplan apply
+
 reboot
 
 # SSH Access
