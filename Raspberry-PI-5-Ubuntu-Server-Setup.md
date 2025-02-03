@@ -28,7 +28,15 @@ PasswordAuthentication yes
 KbdInteractiveAuthentication yes
 systemctl restart ssh
 
-# Install Postgresql 17 +
+# Install Postgresql 
+
+apt install postgresql 
+
+change user postgres passwod to postgres
+sudo -u postgres psql
+alter user postgres with password 'xxxxxxx'
+
+# Setup Postgresql Replication
 
 
 
