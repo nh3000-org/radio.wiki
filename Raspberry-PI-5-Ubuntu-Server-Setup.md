@@ -35,9 +35,13 @@ reboot
 Out of the box ssh is setup to use ssh keys.  I turn this off for local network access.
 
 Nano /etc/ssh/sshd_config
+
 #PubkeyAuthentication yes - Comment Out
+
 PasswordAuthentication yes
+
 KbdInteractiveAuthentication yes
+
 systemctl restart ssh
 
 # Install Postgresql 
@@ -45,7 +49,9 @@ systemctl restart ssh
 apt install postgresql 
 
 change user postgres passwod to postgres
+
 sudo -u postgres psql
+
 alter user postgres with password 'xxxxxxx'
 
 # Setup Postgresql Replication
