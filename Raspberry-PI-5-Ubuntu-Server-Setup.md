@@ -56,6 +56,30 @@ alter user postgres with password 'xxxxxxx'
 
 # Setup Postgresql Replication
 
+Physical (Streaming) Replication
+
+Configure the Primary Node:
+
+Edit the postgresql.conf file to set wal_level to replica or logical, max_wal_senders to a value greater than 0, and hot_standby to on.
+
+Modify the pg_hba.conf file to allow replication connections from the replica node.
+Create a replication user with the necessary privileges.
+
+Set Up the Replica Node:
+
+Install PostgreSQL on the replica node.
+
+Use the pg_basebackup utility to create a backup of the primary node's data directory.
+
+Configure the replica node to start streaming replication by setting up the recovery.conf file.
+
+Start Replication:
+
+Ensure the primary node is running and the replica node is configured correctly.
+
+Start the PostgreSQL service on the replica node to begin streaming replication.
+
+
 
 
 
