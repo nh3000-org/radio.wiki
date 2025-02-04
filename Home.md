@@ -24,9 +24,9 @@ Video requirements may include ffmpv...(WIP)
 * 1 Audio Sciences Audio Card for Balanced Output
 * Cabinet and power supply to support above
 * 2 network connection network card 1Gb
-* External SSD for Backup
+* Raspberry PI 5 for Postgresql and NATS replication
 
-Hewlett Packard Enterprise ProLiant ML30 Gen11 with 4 samsung ssd 1tb drives looks like a good fit.
+Hewlett Packard Enterprise ProLiant ML30 Gen11 with 5 samsung ssd 1tb drives looks like a good fit.
 
 # Networking
 
