@@ -46,7 +46,9 @@ This adds the ability to introduce new songs, the INTRO/OUTRO is based on even o
 
 Rotate the stub by unzipping the original stub and fill it with content.. Transfer the stub to the broadcast server and import it.
 
+## Export Stub For Restore
 
+In the Inventory screen, select Export Stub to write an Importable Stub to the FS.  The defalt location is /home/user?/backup/stub
 
 ## Maintenance
 
