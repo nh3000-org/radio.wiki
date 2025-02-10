@@ -50,6 +50,10 @@ Rotate the stub by unzipping the original stub and fill it with content.. Transf
 
 In the Inventory screen, select Export Stub to write an Importable Stub to the FS.  The defalt location is /home/user?/backup/stub
 
+## Sync DB to FS
+
+Sync the database to the file system.  Any item not on the File System is deleted from the DB
+
 ## Maintenance
 
 To facilitate rapid building, a copy function is available to copy from one day to another day.
