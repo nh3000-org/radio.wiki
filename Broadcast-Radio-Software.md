@@ -6,6 +6,9 @@ Put broadcast signal and administrative at a tower location.  Remote studio for 
 
 The software is designed to run on a Linux server with a desktop.  A VPN connection to the network and then a Remote Desktop to the server is used for administration.  Layer 3 (VPN) or Layer 2 (MPLS)
 will both work but MPLS provides better security.  Consult with your network engineer for additional information.
+
+Another method uses Cloudflare vpn capabilities,  This is by far the easiest.
+
 # Inventory
 
 ## ADD/CHANGE/DELETE
