@@ -1,4 +1,6 @@
-# Login Screen. For illustration purposes to show all the tabs that are hidden when in normal size.
+# Login Screen 
+
+For illustration purposes to show all the tabs that are hidden when in normal size.
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/1-login.png)
 
