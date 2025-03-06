@@ -24,6 +24,21 @@ Erase the messages in the logs by tapping Erase All Messages.
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/5-login.png)
 
+# Messages
+
+The application logs errors to the messages tab.  Messages can be entered here also.
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/1-messages.png)
+
+To enter a message enter it here.
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/2-messages.png)
+
+Then press the send button.
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/3-messages.png)
+
+
 
 
 
