@@ -39,6 +39,13 @@ Then press the send button.
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/3-messages.png)
 
 
+# Reports
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/1-reports.png)
+
+If needed prompts for parameters show in a pop up.
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/2-reports.png)
 
 
 
