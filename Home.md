@@ -27,6 +27,13 @@ Video requirements may include ffmpv...(WIP)
 * Raspberry PI 5 for Postgresql and NATS replication
 
 Hewlett Packard Enterprise ProLiant ML30 Gen11 with 5 samsung ssd 1tb drives looks like a good fit.
+or 
+
+[HPE ProLiant ML110 Gen11 5416S 2.0GHz 16-core 1P 32GB-R VROC 8SFF 800W RPS Server](https://www.newegg.com/hpe-proliant-ml110-gen11-tower/p/0XP-00VY-00AY3?Item=0XP-00VY-00AY3&SoldByNewegg=1)
+
+[Dell PowerEdge T150](https://www.newegg.com/server-system-configurator/PowerEdge-T150-Server/59-155-957)
+
+
 
 # Networking
 
