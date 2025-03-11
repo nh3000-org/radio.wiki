@@ -18,16 +18,16 @@ Video requirements may include ffmpv...(WIP)
 # Hardware Requirements
 
 * 32 Gb Memory
-* 5 ssd's as 1 boot drive and 1 home drive and 1 ZFS Raid with 3 drives
-* Modern Day Graphics Card
-* 8 core CPU with 16 threads
+* 4 ssd's as 1 boot drive  and 1 Hardware Raid Raid with 3 drives
+* Modern Day Graphics Card 
+* Intel Zeon Processor 
 * 1 Audio Sciences Audio Card for Balanced Output
 * Cabinet and power supply to support above
-* 2 network connection network card 1Gb
-* Raspberry PI 5 for Postgresql and NATS replication
+* 2 network connection network card 1 Gb
 
-Hewlett Packard Enterprise ProLiant ML30 Gen11 with 5 samsung ssd 1tb drives looks like a good fit.
-or 
+Some Options
+
+Looks like the server is going to cost 5k each and need 2.
 
 [HPE ProLiant ML110 Gen11 5416S 2.0GHz 16-core 1P 32GB-R VROC 8SFF 800W RPS Server](https://www.newegg.com/hpe-proliant-ml110-gen11-tower/p/0XP-00VY-00AY3?Item=0XP-00VY-00AY3&SoldByNewegg=1)
 
