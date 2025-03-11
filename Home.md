@@ -33,7 +33,9 @@ Looks like the server is going to cost 5k each and need 2.
 
 [Dell PowerEdge T150](https://www.newegg.com/server-system-configurator/PowerEdge-T150-Server/59-155-957)
 
+[Audio Science Sound Card](https://www.audioscience.com/internet/products/sound_cards/asi581x.htm)
 
+[Optimod](https://www.orban.com/overview-optimod-5950-audio-processor)
 
 # Networking
 
