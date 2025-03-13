@@ -47,7 +47,21 @@ If needed prompts for parameters show in a pop up.
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/2-reports.png)
 
+# Inventory
 
+The playlist is organized by category, the schedule is played by category as defined in the schedule.
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/1-inventory.png)
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/2-inventory.png)
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/3-inventory.png)
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/4-inventory.png)
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/5-inventory.png)
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/6-inventory.png)
 
 
 
