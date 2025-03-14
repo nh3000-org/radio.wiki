@@ -103,6 +103,8 @@ Deleting a schedule item is also an option.
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/4-schedule.png)
 
+Save the entry when you are done.
+
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/5-schedule.png)
 
 
