@@ -49,11 +49,13 @@ If needed prompts for parameters show in a pop up.
 
 # Inventory
 
-The playlist is organized by category, the schedule is played by category as defined in the schedule.
+The playlist is organized by category, the schedule is played by category as defined in the schedule. 
+
+As a best practice, done edit a currently active schedule.
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/1-inventory.png)
 
-Add a single inventory item.  Make Sure ARTIST, SONG, ALBUM is filled out.  Use ALBUM to synchronize ADS with your billing system.
+Add a single inventory item.  Make Sure ARTIST, SONG, ALBUM is filled out.  Use ALBUM to synchronize ADS with your billing system.  Also, you must upload the content.
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/2-inventory.png)
 
@@ -89,9 +91,15 @@ Once the schedule is set, it usually does not change.
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/1-schedule.png)
 
+Adding a single item is used to fine tune the schedule.
+
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/2-schedule.png)
 
+Deleting a schedule item is also an option.
+
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/3-schedule.png)
+
+Deleting a schedule item is also an option.
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/4-schedule.png)
 
