@@ -53,9 +53,19 @@ The playlist is organized by category, the schedule is played by category as def
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/1-inventory.png)
 
+Add a single inventory item.  Make Sure ARTIST, SONG, ALBUM is filled out.  Use ALBUM to synchronize ADS with your billing system.
+
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/2-inventory.png)
 
+Rest of inventory add. The song length and stats are filled out as the item gets played.
+
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/3-inventory.png)
+
+Import a STUB.  This is a directory listing of all categories that will contain the mp3's.  ARTIST-SONG-ALBUM.mp3 format.  For TOP40 it is:
+
+* ARTIST-SONG-ALBUM.mp3
+* ARTIST-SONG-ALBUMINTRO.mp3
+* ARTIST-SONG-ALBUMOUTRO.mp3
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/4-inventory.png)
 
