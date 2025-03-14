@@ -69,7 +69,11 @@ Import a STUB.  This is a directory listing of all categories that will contain 
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/4-inventory.png)
 
+Export a STUB,  includes the entrire inventory in the STUB.  This is a backup of the SYSTEM, withour the statistics.  Go to the CATEGORIES tab to export a blank STUB.
+
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/5-inventory.png)
+
+Occasionally it is necessary to synchronize the database with the file system.  This removes all database entries without a corresponding backing track.
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/6-inventory.png)
 
