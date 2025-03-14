@@ -77,5 +77,24 @@ Occasionally it is necessary to synchronize the database with the file system.  
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/6-inventory.png)
 
+# Schedule
+
+Schedule is the heart of the system.  The onair player derives its actions from the schedule.
+
+Generally, you would create a days schedule and copy it to other days.  Then you can modify it as needed, for example syndicated shows.
+
+The schedule is partitioned into DAY-HOUR-SEQUENCE.  
+
+Once the schedule is set, it usually does not change.
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/1-schedule.png)
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/2-schedule.png)
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/3-schedule.png)
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/4-schedule.png)
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/5-schedule.png)
 
 
