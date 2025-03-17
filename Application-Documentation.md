@@ -107,4 +107,18 @@ Save the entry when you are done.
 
 ![](https://github.com/nh3000-org/radio/blob/main/screenshots/5-schedule.png)
 
+# Categories
+
+Categories defines the items on a schedule group.
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/1-category.png)
+
+Export a STUB that is used to build content.  The export location is displayed at the bottom of the app.  Point your ftp client towards this to retrieve the stub locally.  The stub can be reused locally.
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/2-category.png)
+
+Add a new category, then save it.  If you click on an existing category you may change its description or delete it.  For delete the category must be void of inventory items.
+
+![](https://github.com/nh3000-org/radio/blob/main/screenshots/3-category.png)
+
 
