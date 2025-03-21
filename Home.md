@@ -37,14 +37,17 @@ Looks like the server is going to cost 5k each and need 2.
 
 [Optimod](https://www.orban.com/overview-optimod-5950-audio-processor)
 
+[Business Router](Ubiquiti Network Dream Machine Special Edition (UDM-SE (180W)))
+
 # Networking
 
-* Business Router with 8 RJ45 Connections
-* Business Router that Supports Tunneling VPN
+You will need a network engineer on site for configuration.
+
+Business class Internet Connection
+
 
 This is a single computer offering a remote desktop and radio station control.  Individual assets or batch upload is supported (stub).  Automated and on-demand reports.  This computer plays the broadcast based on the configuration provided by the schedule.
 
-VPN provider [Cloudflare](https://developers.cloudflare.com/cloudflare-one/connections/connect-devices/warp/download-warp/)
 
 # Schedule
 
