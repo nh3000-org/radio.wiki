@@ -37,7 +37,7 @@ Looks like the server is going to cost 5k each and need 2.
 
 [Optimod](https://www.orban.com/overview-optimod-5950-audio-processor)
 
-[Business Router](Ubiquiti Network Dream Machine Special Edition (UDM-SE (180W)))
+[Business Router](https://www.neweggbusiness.com/product/product.aspx?item=9b-0xp-000a-005d9)
 
 # Networking
 
