@@ -35,6 +35,8 @@ Looks like the server is going to cost 5k each and need 2.
 
 [Audio Science Sound Card](https://www.audioscience.com/internet/products/sound_cards/asi581x.htm)
 
+[Graphics Card](https://www.newegg.com/p/pl?d=NVIDIA+GeForce+RTX+4060+Ti)
+
 [Optimod](https://www.orban.com/overview-optimod-5950-audio-processor)
 
 [Business Router](https://www.neweggbusiness.com/product/product.aspx?item=9b-0xp-000a-005d9)
