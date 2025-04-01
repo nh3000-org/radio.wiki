@@ -65,7 +65,10 @@ Connect to the VPN.
 
 Connect to the Remote Desktop, using [Remmina](https://remmina.org/).  NEVER log out just disconnect the RDP client. 
 
-Run the application.
+Move your content using a FTP client.
+
+Then use the application to import the stub.
+
 
 FTP your stubs/content to the server to be used by the application.
 
