@@ -45,10 +45,29 @@ Looks like the server is going to cost 5k each and need 2.
 
 You will need a network engineer on site for configuration.
 
-Business class Internet Connection
+Create a private network on 10. address space.
 
+Put all internet facing devices on this network.
+
+Create a VPN for each user on the router.
+
+Forward ports a necessary from the cable modem.
+
+# Business class Internet Connection
 
 This is a single computer offering a remote desktop and radio station control.  Individual assets or batch upload is supported (stub).  Automated and on-demand reports.  This computer plays the broadcast based on the configuration provided by the schedule.
+
+# Remote Access
+
+Install the VPN as per your routers instructions.
+
+Connect to the VPN.
+
+Connect to the Remote Desktop, using [Remmina](https://remmina.org/).  NEVER log out just disconnect the RDP client. 
+
+Run the application.
+
+FTP your stubs/content to the server to be used by the application.
 
 
 # Schedule
