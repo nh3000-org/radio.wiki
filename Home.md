@@ -53,6 +53,8 @@ Create a VPN for each user on the router.
 
 Forward ports a necessary from the cable modem.
 
+A convenience HTTP interfaces is available to upload and process a stub.  Point your browser to "http://IPADDRESS:8080/upload" once you are connected to the VPN.
+
 # Business class Internet Connection
 
 This is a single computer offering a remote desktop and radio station control.  Individual assets or batch upload is supported (stub).  Automated and on-demand reports.  This computer plays the broadcast based on the configuration provided by the schedule.
